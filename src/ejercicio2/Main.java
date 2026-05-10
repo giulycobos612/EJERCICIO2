@@ -25,7 +25,7 @@ public class Main {
 
             switch (opcion) {
                 case 1:
-                    // Ingresa datos mientras exista espacio disponible
+                  
                     if (indiceActual < MAX) {
                         System.out.print("Ingrese Dirección IP: ");
                         String ip = sc.nextLine();
@@ -34,10 +34,10 @@ public class Main {
                         System.out.print("¿Acceso permitido? (true/false): ");
                         boolean esPermitida = Boolean.parseBoolean(sc.nextLine());
 
-                        // Crear objeto y guardarlo en el arreglo
+                    
                         sistemaSeguridad[indiceActual] = new RegistroIP(ip, hora, esPermitida);
 
-                        // Conteo de intentos fallidos
+                       
                         if (!esPermitida) {
                             intentosFallidos++;
                         }
@@ -50,7 +50,7 @@ public class Main {
                     break;
 
                 case 2:
-                    // Solicita índice específico para realizar la operación
+              
                     if (indiceActual == 0) {
                         System.out.println("No hay datos registrados aún.");
                     } else {
@@ -67,7 +67,7 @@ public class Main {
                     break;
 
                 case 3:
-                    // Mostrar reporte completo usando ciclos for
+                
                     System.out.println("\n--- REPORTE DE ACCESOS ---");
                     for (int i = 0; i < indiceActual; i++) {
                         sistemaSeguridad[i].mostrarEstado();
